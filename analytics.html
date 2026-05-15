@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width,
+
+initial-scale=1.0" />
+
+<title>Analytics Dashboard</title>
+
+<link rel="stylesheet" href="style.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<div class="container">
+<header class="page-header">
+<a href="admin.html" class="back-link"> ←Back </a>
+
+<div class="logo">
+<span class="logo-icon">📊</span>
+
+<h1>Smart Analytics Dashboard</h1>
+</div>
+
+<p class="tagline">AI-assisted Waste Monitoring
+
+Insights</p>
+</header>
+
+<!-- TOP CARDS -->
+
+<section class="admin-stats">
+<div class="stat-card">
+<h3>🌍 Carbon Saved</h3>
+<span id="analyticsCarbon" class="score-value"> 0 KG
+
+</span>
+
+</div>
+
+<div class="stat-card">
+<h3>🏆 Best Area</h3>
+
+<span id="bestArea" class="score-value"
+
+style="font-size: 1.5rem">
+
+--
+</span>
+</div>
+
+<div class="stat-card">
+<h3>🚨 Critical Zone</h3>
+
+<span id="criticalArea" class="score-value"
+
+style="font-size: 1.5rem">
+
+--
+</span>
+</div>
+
+<div class="stat-card">
+<h3>♻ Segregation Rate</h3>
+
+<span id="segregationRate" class="score-value"> 0%
+
+</span>
+
+</div>
+<div class="stat-card">
+<h3>🚛 Today's Collection</h3>
+
+<span
+id="todayCollection"
+class="score-value"
+style="font-size: 2rem"
+>
+0 / 0
+</span>
+</div>
+</section>
+
+<!-- PIE CHART -->
+
+<section class="form-card">
+<h2>📈 Waste Distribution Analytics</h2>
+
+<canvas id="wasteChart"></canvas>
+</section>
+<section class="form-card">
+<h2>📈 Collection Progress</h2>
+
+<div id="collectionProgressContainer"></div>
+</section>
+
+<!-- AREA TABLE -->
+
+<section class="form-card">
+<h2>🏙 Area Performance</h2>
+
+<div class="table-wrapper">
+<table class="data-table">
+<thead>
+<tr>
+<th>Area</th>
+<th>Score</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="analyticsAreaTable"></tbody>
+</table>
+</div>
+</section>
+
+<section class="form-card">
+
+<h2>🚨 Pending Collection Alerts</h2>
+
+<div id="pendingAlerts"></div>
+
+</section>
+
+<!-- SMART INSIGHTS -->
+
+<section class="form-card">
+<h2>🤖 Smart Insights</h2>
+
+<div id="smartInsights"></div>
+</section>
+
+<!-- ENVIRONMENT -->
+
+<section class="form-card">
+<h2>🌱 Environmental Impact</h2>
+
+<div class="mini-stats">
+<div class="mini-stat">
+<h3>🌍 Carbon Reduction</h3>
+<p id="carbonText">0 KG Saved</p>
+</div>
+
+<div class="mini-stat">
+<h3>🌳 Tree Equivalent</h3>
+
+<p id="treeText">0 Trees</p>
+</div>
+</div>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
